@@ -1,0 +1,83 @@
+/* -------------------- style.css -------------------- */
+.bgp-container {
+  max-width: 100%;
+  margin: 30px auto;
+  position: relative;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.bgp-slider {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px;
+}
+
+.bgp-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.bgp-post {
+  flex: 0 0 300px;
+  background: #fff; 
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+  padding: 15px;
+  transition: transform 0.3s;
+}
+
+
+.bgp-post:hover {
+  transform: translateY(-5px);
+}
+
+.bgp-thumb img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.bgp-title a {
+  text-decoration: none;
+  color: #000;
+}
+
+.bgp-title {
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+
+.bgp-cat {
+  font-size: 13px;
+  color: #888;
+}
+
+.bgp-excerpt {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Navigation Arrows */
+.bgp-nav {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.9);
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  padding: 8px 12px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.bgp-nav.left { left: 10px; }
+.bgp-nav.right { right: 10px; }
+
+.bgp-nav:hover {
+  background: #f3f3f3;
+}
